@@ -1,0 +1,10 @@
+*.d
+*.o
+*.gch
+*.pch
+*.out
+*.exe
+*.swp
+bin/
+build/
+.DS_Store
